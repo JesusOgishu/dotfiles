@@ -1,73 +1,60 @@
 add_newline = true
 format = """
-[   $directory  $git_branch ](bg:sapphire fg:text)[](sapphire)$character"""
-right_format = """[](sapphire)[ ${custom.spotify}$time  $battery ](bg:sapphire fg:text)"""
-palette = "catppuccin_mocha"
+[ $directory  $git_branch ](fg:caramelo)$character"""
+right_format = """[${custom.spotify}$time  $battery ](fg:caramelo)"""
+palette = "coffee"
 
-[palettes.catppuccin_mocha]
-rosewater = "#f5e0dc"
-flamingo  = "#f2cdcd"
-pink      = "#f5c2e7"
-mauve     = "#cba6f7"
-red       = "#f38ba8"
-maroon    = "#eba0ac"
-peach     = "#fab387"
-yellow    = "#f9e2af"
-green     = "#a6e3a1"
-teal      = "#94e2d5"
-sky       = "#89dceb"
-sapphire  = "#3b6ea5"
-blue      = "#89b4fa"
-lavender  = "#b4befe"
-text      = "#cdd6f4"
-subtext1  = "#bac2de"
-subtext0  = "#a6adc8"
-overlay2  = "#9399b2"
-overlay1  = "#7f849c"
-overlay0  = "#6c7086"
-surface2  = "#585b70"
-surface1  = "#45475a"
-surface0  = "#313244"
-base      = "#1e1e2e"
-mantle    = "#181825"
-crust     = "#11111b"
+[palettes.coffee]
+espresso  = "#0a0806"
+crust     = "#050403"
+surface   = "#1c160f"
+overlay   = "#4a3f33"
+text      = "#e8dcc8"
+muted     = "#6b5d4a"
+caramelo  = "#c8986b"
+canela    = "#a97155"
+latte     = "#d9b38c"
+terracota = "#b5654a"
+oliva     = "#9cae6b"
+mostaza   = "#d9a441"
+rosa      = "#b07d8a"
 
 [directory]
-style             = "bg:sapphire fg:text"
+style             = "fg:caramelo"
 truncation_length = 1
 format            = "[$path]($style)"
 
 [git_branch]
-format = "[ $branch]($style)"
-style  = "bg:sapphire fg:text"
+format = "[ $branch]($style)"
+style  = "fg:caramelo"
 
 [time]
 disabled    = false
 format      = "[$time]($style)"
-style       = "bg:sapphire fg:text"
+style       = "fg:caramelo"
 time_format = "%I:%M:%S %p"
 
 [character]
-success_symbol = " [❯](sky)"
-error_symbol   = " [❯](red)"
+success_symbol = " [❯](latte)"
+error_symbol   = " [❯](terracota)"
 
 [custom.spotify]
 description = "Cancion sonando en Spotify"
 command     = "~/.config/starship-spotify.sh"
 when        = true
 shell       = ["bash", "--noprofile", "--norc"]
-symbol      = "  "
-style       = "bg:sapphire fg:text"
+symbol      = ""
+style       = "fg:caramelo"
 format      = "[$symbol$output  ]($style)"
 
 [battery]
-full_symbol        = " "
-charging_symbol    = " "
-discharging_symbol = " "
-unknown_symbol     = " "
-empty_symbol       = " "
+full_symbol        = " "
+charging_symbol    = " "
+discharging_symbol = " "
+unknown_symbol     = " "
+empty_symbol       = " "
 format             = "[$percentage]($style)"
 
 [[battery.display]]
 threshold = 100
-style     = "bg:sapphire fg:text"
+style     = "fg:caramelo"
