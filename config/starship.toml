@@ -1,7 +1,7 @@
 add_newline = true
 format = """
 [ $directory  $git_branch ](fg:caramelo)$character"""
-right_format = """[${custom.spotify}$time  $battery ](fg:caramelo)"""
+right_format = """[$time  $battery ](fg:caramelo)"""
 palette = "coffee"
 
 [palettes.coffee]
@@ -37,15 +37,6 @@ time_format = "%I:%M:%S %p"
 [character]
 success_symbol = " [❯](latte)"
 error_symbol   = " [❯](terracota)"
-
-[custom.spotify]
-description = "Cancion sonando en Spotify"
-command     = "~/.config/starship-spotify.sh"
-when        = true
-shell       = ["bash", "--noprofile", "--norc"]
-symbol      = ""
-style       = "fg:caramelo"
-format      = "[$symbol$output  ]($style)"
 
 [battery]
 full_symbol        = " "
