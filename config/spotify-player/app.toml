@@ -1,1 +1,25 @@
 client_id = "8b9e11a93df3456fa934c5b19f50df2f"
+
+theme = "coffee"
+
+[[themes]]
+name = "coffee"
+[themes.palette]
+background = "#1c1410"
+foreground = "#d9c3a9"
+black = "#1c1410"
+blue = "#8a6a4f"
+cyan = "#b5967a"
+green = "#a38560"
+magenta = "#c79d6b"
+red = "#b5651d"
+white = "#d9c3a9"
+yellow = "#d4a056"
+bright_black = "#3b2e24"
+bright_blue = "#a98762"
+bright_cyan = "#d2b48c"
+bright_green = "#c2a278"
+bright_magenta = "#e0b687"
+bright_red = "#cf7a3a"
+bright_white = "#f0e4d4"
+bright_yellow = "#e6b96a"
